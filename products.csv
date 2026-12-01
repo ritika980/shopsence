@@ -1,0 +1,121 @@
+ProductID,ProductName,Category,Subcategory,UnitPrice,Description,Rating
+P0001,Digital Headphones 001,Electronics,Mobile,59.8,"Digital Headphones 001, a mobile product designed for everyday use. Explore practical electronics quality and thoughtful details.",3.6
+P0002,Compact Table Lamp 002,Home & Kitchen,Decor,12.27,"Compact Table Lamp 002, a decor product designed for everyday use. Explore practical home & kitchen quality and thoughtful details.",4.8
+P0003,Comfort Cotton Shirt 003,Fashion,Bags,40.73,"Comfort Cotton Shirt 003, a bags product designed for everyday use. Explore practical fashion quality and thoughtful details.",3.9
+P0004,Botanical Shampoo 004,Beauty,Makeup,37.05,"Botanical Shampoo 004, a makeup product designed for everyday use. Explore practical beauty quality and thoughtful details.",3.6
+P0005,Training Yoga Mat 005,Sports,Training,68.05,"Training Yoga Mat 005, a training product designed for everyday use. Explore practical sports quality and thoughtful details.",4.0
+P0006,Complete Recipe Book 006,Books,Technology,25.47,"Complete Recipe Book 006, a technology product designed for everyday use. Explore practical books quality and thoughtful details.",4.0
+P0007,Smart Headphones 007,Electronics,Audio,27.17,"Smart Headphones 007, a audio product designed for everyday use. Explore practical electronics quality and thoughtful details.",4.6
+P0008,Classic Storage Basket 008,Home & Kitchen,Appliances,26.53,"Classic Storage Basket 008, a appliances product designed for everyday use. Explore practical home & kitchen quality and thoughtful details.",3.7
+P0009,Everyday Jacket 009,Fashion,Shoes,45.23,"Everyday Jacket 009, a shoes product designed for everyday use. Explore practical fashion quality and thoughtful details.",3.6
+P0010,Radiant Body Lotion 010,Beauty,Wellness,39.26,"Radiant Body Lotion 010, a wellness product designed for everyday use. Explore practical beauty quality and thoughtful details.",3.3
+P0011,Active Fitness Gloves 011,Sports,Fitness,52.88,"Active Fitness Gloves 011, a fitness product designed for everyday use. Explore practical sports quality and thoughtful details.",3.6
+P0012,Practical Reference Guide 012,Books,Children,68.02,"Practical Reference Guide 012, a children product designed for everyday use. Explore practical books quality and thoughtful details.",4.7
+P0013,Smart Keyboard 013,Electronics,Audio,65.56,"Smart Keyboard 013, a audio product designed for everyday use. Explore practical electronics quality and thoughtful details.",3.8
+P0014,Modern Water Bottle 014,Home & Kitchen,Kitchen,34.79,"Modern Water Bottle 014, a kitchen product designed for everyday use. Explore practical home & kitchen quality and thoughtful details.",3.4
+P0015,Comfort Jacket 015,Fashion,Clothing,9.48,"Comfort Jacket 015, a clothing product designed for everyday use. Explore practical fashion quality and thoughtful details.",4.0
+P0016,Nourishing Body Lotion 016,Beauty,Wellness,27.42,"Nourishing Body Lotion 016, a wellness product designed for everyday use. Explore practical beauty quality and thoughtful details.",4.5
+P0017,Endurance Yoga Mat 017,Sports,Fitness,23.03,"Endurance Yoga Mat 017, a fitness product designed for everyday use. Explore practical sports quality and thoughtful details.",3.4
+P0018,Modern Recipe Book 018,Books,Children,32.67,"Modern Recipe Book 018, a children product designed for everyday use. Explore practical books quality and thoughtful details.",4.1
+P0019,Portable Charger 019,Electronics,Computer,19.65,"Portable Charger 019, a computer product designed for everyday use. Explore practical electronics quality and thoughtful details.",4.8
+P0020,Classic Storage Basket 020,Home & Kitchen,Decor,45.36,"Classic Storage Basket 020, a decor product designed for everyday use. Explore practical home & kitchen quality and thoughtful details.",4.4
+P0021,Tailored Cotton Shirt 021,Fashion,Shoes,41.02,"Tailored Cotton Shirt 021, a shoes product designed for everyday use. Explore practical fashion quality and thoughtful details.",4.9
+P0022,Nourishing Cleansing Balm 022,Beauty,Skincare,34.38,"Nourishing Cleansing Balm 022, a skincare product designed for everyday use. Explore practical beauty quality and thoughtful details.",5.0
+P0023,Trail Training Bands 023,Sports,Outdoor,107.0,"Trail Training Bands 023, a outdoor product designed for everyday use. Explore practical sports quality and thoughtful details.",5.0
+P0024,Practical Field Guide 024,Books,Children,36.68,"Practical Field Guide 024, a children product designed for everyday use. Explore practical books quality and thoughtful details.",4.8
+P0025,Smart Keyboard 025,Electronics,Audio,29.64,"Smart Keyboard 025, a audio product designed for everyday use. Explore practical electronics quality and thoughtful details.",5.0
+P0026,Compact Organizer 026,Home & Kitchen,Appliances,42.78,"Compact Organizer 026, a appliances product designed for everyday use. Explore practical home & kitchen quality and thoughtful details.",4.6
+P0027,Urban Sneakers 027,Fashion,Clothing,40.36,"Urban Sneakers 027, a clothing product designed for everyday use. Explore practical fashion quality and thoughtful details.",4.7
+P0028,Daily Face Serum 028,Beauty,Makeup,11.35,"Daily Face Serum 028, a makeup product designed for everyday use. Explore practical beauty quality and thoughtful details.",4.5
+P0029,Performance Fitness Gloves 029,Sports,Outdoor,20.39,"Performance Fitness Gloves 029, a outdoor product designed for everyday use. Explore practical sports quality and thoughtful details.",3.8
+P0030,Modern Reference Guide 030,Books,Business,37.29,"Modern Reference Guide 030, a business product designed for everyday use. Explore practical books quality and thoughtful details.",3.9
+P0031,Pro Charger 031,Electronics,Mobile,10.81,"Pro Charger 031, a mobile product designed for everyday use. Explore practical electronics quality and thoughtful details.",4.8
+P0032,Essential Water Bottle 032,Home & Kitchen,Kitchen,35.56,"Essential Water Bottle 032, a kitchen product designed for everyday use. Explore practical home & kitchen quality and thoughtful details.",3.6
+P0033,Tailored Backpack 033,Fashion,Bags,158.34,"Tailored Backpack 033, a bags product designed for everyday use. Explore practical fashion quality and thoughtful details.",3.6
+P0034,Radiant Face Serum 034,Beauty,Wellness,14.63,"Radiant Face Serum 034, a wellness product designed for everyday use. Explore practical beauty quality and thoughtful details.",4.5
+P0035,Training Training Bands 035,Sports,Fitness,37.0,"Training Training Bands 035, a fitness product designed for everyday use. Explore practical sports quality and thoughtful details.",4.1
+P0036,Complete Learning Journal 036,Books,Children,37.59,"Complete Learning Journal 036, a children product designed for everyday use. Explore practical books quality and thoughtful details.",3.6
+P0037,Pro Charger 037,Electronics,Audio,6.7,"Pro Charger 037, a audio product designed for everyday use. Explore practical electronics quality and thoughtful details.",4.2
+P0038,Modern Cookware Set 038,Home & Kitchen,Appliances,15.82,"Modern Cookware Set 038, a appliances product designed for everyday use. Explore practical home & kitchen quality and thoughtful details.",4.8
+P0039,Signature Travel Bag 039,Fashion,Bags,47.57,"Signature Travel Bag 039, a bags product designed for everyday use. Explore practical fashion quality and thoughtful details.",3.6
+P0040,Nourishing Face Serum 040,Beauty,Haircare,12.18,"Nourishing Face Serum 040, a haircare product designed for everyday use. Explore practical beauty quality and thoughtful details.",3.3
+P0041,Endurance Yoga Mat 041,Sports,Fitness,33.66,"Endurance Yoga Mat 041, a fitness product designed for everyday use. Explore practical sports quality and thoughtful details.",4.7
+P0042,Illustrated Learning Journal 042,Books,Fiction,33.11,"Illustrated Learning Journal 042, a fiction product designed for everyday use. Explore practical books quality and thoughtful details.",4.3
+P0043,Pro Phone Stand 043,Electronics,Mobile,27.23,"Pro Phone Stand 043, a mobile product designed for everyday use. Explore practical electronics quality and thoughtful details.",4.5
+P0044,Compact Table Lamp 044,Home & Kitchen,Storage,58.67,"Compact Table Lamp 044, a storage product designed for everyday use. Explore practical home & kitchen quality and thoughtful details.",4.0
+P0045,Everyday Backpack 045,Fashion,Clothing,33.98,"Everyday Backpack 045, a clothing product designed for everyday use. Explore practical fashion quality and thoughtful details.",3.5
+P0046,Botanical Moisturizer 046,Beauty,Wellness,44.45,"Botanical Moisturizer 046, a wellness product designed for everyday use. Explore practical beauty quality and thoughtful details.",3.8
+P0047,Training Fitness Gloves 047,Sports,Training,21.28,"Training Fitness Gloves 047, a training product designed for everyday use. Explore practical sports quality and thoughtful details.",4.6
+P0048,Practical Recipe Book 048,Books,Technology,57.81,"Practical Recipe Book 048, a technology product designed for everyday use. Explore practical books quality and thoughtful details.",4.4
+P0049,Pro Headphones 049,Electronics,Computer,21.44,"Pro Headphones 049, a computer product designed for everyday use. Explore practical electronics quality and thoughtful details.",3.7
+P0050,Essential Table Lamp 050,Home & Kitchen,Decor,100.76,"Essential Table Lamp 050, a decor product designed for everyday use. Explore practical home & kitchen quality and thoughtful details.",4.3
+P0051,Comfort Travel Bag 051,Fashion,Clothing,14.16,"Comfort Travel Bag 051, a clothing product designed for everyday use. Explore practical fashion quality and thoughtful details.",4.4
+P0052,Radiant Cleansing Balm 052,Beauty,Skincare,15.35,"Radiant Cleansing Balm 052, a skincare product designed for everyday use. Explore practical beauty quality and thoughtful details.",4.0
+P0053,Performance Running Bottle 053,Sports,Fitness,55.85,"Performance Running Bottle 053, a fitness product designed for everyday use. Explore practical sports quality and thoughtful details.",4.0
+P0054,Modern Story Collection 054,Books,Fiction,23.17,"Modern Story Collection 054, a fiction product designed for everyday use. Explore practical books quality and thoughtful details.",4.6
+P0055,Portable Keyboard 055,Electronics,Accessories,67.44,"Portable Keyboard 055, a accessories product designed for everyday use. Explore practical electronics quality and thoughtful details.",4.9
+P0056,Premium Table Lamp 056,Home & Kitchen,Decor,36.35,"Premium Table Lamp 056, a decor product designed for everyday use. Explore practical home & kitchen quality and thoughtful details.",4.3
+P0057,Comfort Jacket 057,Fashion,Accessories,33.61,"Comfort Jacket 057, a accessories product designed for everyday use. Explore practical fashion quality and thoughtful details.",4.1
+P0058,Radiant Body Lotion 058,Beauty,Skincare,50.28,"Radiant Body Lotion 058, a skincare product designed for everyday use. Explore practical beauty quality and thoughtful details.",4.0
+P0059,Endurance Running Bottle 059,Sports,Training,38.67,"Endurance Running Bottle 059, a training product designed for everyday use. Explore practical sports quality and thoughtful details.",3.6
+P0060,Complete Field Guide 060,Books,Business,31.33,"Complete Field Guide 060, a business product designed for everyday use. Explore practical books quality and thoughtful details.",4.0
+P0061,Digital Keyboard 061,Electronics,Mobile,25.24,"Digital Keyboard 061, a mobile product designed for everyday use. Explore practical electronics quality and thoughtful details.",4.2
+P0062,Premium Cookware Set 062,Home & Kitchen,Storage,21.47,"Premium Cookware Set 062, a storage product designed for everyday use. Explore practical home & kitchen quality and thoughtful details.",3.5
+P0063,Comfort Jacket 063,Fashion,Shoes,25.61,"Comfort Jacket 063, a shoes product designed for everyday use. Explore practical fashion quality and thoughtful details.",3.9
+P0064,Gentle Cleansing Balm 064,Beauty,Haircare,8.53,"Gentle Cleansing Balm 064, a haircare product designed for everyday use. Explore practical beauty quality and thoughtful details.",4.8
+P0065,Performance Yoga Mat 065,Sports,Training,60.54,"Performance Yoga Mat 065, a training product designed for everyday use. Explore practical sports quality and thoughtful details.",5.0
+P0066,Modern Recipe Book 066,Books,Technology,37.95,"Modern Recipe Book 066, a technology product designed for everyday use. Explore practical books quality and thoughtful details.",3.7
+P0067,Smart Speaker 067,Electronics,Computer,49.49,"Smart Speaker 067, a computer product designed for everyday use. Explore practical electronics quality and thoughtful details.",5.0
+P0068,Modern Table Lamp 068,Home & Kitchen,Storage,26.38,"Modern Table Lamp 068, a storage product designed for everyday use. Explore practical home & kitchen quality and thoughtful details.",4.7
+P0069,Signature Sneakers 069,Fashion,Shoes,48.83,"Signature Sneakers 069, a shoes product designed for everyday use. Explore practical fashion quality and thoughtful details.",4.7
+P0070,Gentle Moisturizer 070,Beauty,Skincare,56.55,"Gentle Moisturizer 070, a skincare product designed for everyday use. Explore practical beauty quality and thoughtful details.",5.0
+P0071,Endurance Trail Pack 071,Sports,Outdoor,52.36,"Endurance Trail Pack 071, a outdoor product designed for everyday use. Explore practical sports quality and thoughtful details.",3.7
+P0072,Complete Recipe Book 072,Books,Technology,41.76,"Complete Recipe Book 072, a technology product designed for everyday use. Explore practical books quality and thoughtful details.",4.2
+P0073,Portable Keyboard 073,Electronics,Audio,26.42,"Portable Keyboard 073, a audio product designed for everyday use. Explore practical electronics quality and thoughtful details.",4.5
+P0074,Premium Storage Basket 074,Home & Kitchen,Storage,21.13,"Premium Storage Basket 074, a storage product designed for everyday use. Explore practical home & kitchen quality and thoughtful details.",3.4
+P0075,Everyday Backpack 075,Fashion,Shoes,12.92,"Everyday Backpack 075, a shoes product designed for everyday use. Explore practical fashion quality and thoughtful details.",3.6
+P0076,Nourishing Cleansing Balm 076,Beauty,Wellness,14.73,"Nourishing Cleansing Balm 076, a wellness product designed for everyday use. Explore practical beauty quality and thoughtful details.",3.2
+P0077,Trail Yoga Mat 077,Sports,Training,36.87,"Trail Yoga Mat 077, a training product designed for everyday use. Explore practical sports quality and thoughtful details.",3.7
+P0078,Illustrated Field Guide 078,Books,Fiction,43.51,"Illustrated Field Guide 078, a fiction product designed for everyday use. Explore practical books quality and thoughtful details.",4.2
+P0079,Wireless Headphones 079,Electronics,Accessories,41.16,"Wireless Headphones 079, a accessories product designed for everyday use. Explore practical electronics quality and thoughtful details.",4.3
+P0080,Essential Table Lamp 080,Home & Kitchen,Appliances,15.07,"Essential Table Lamp 080, a appliances product designed for everyday use. Explore practical home & kitchen quality and thoughtful details.",3.3
+P0081,Signature Cotton Shirt 081,Fashion,Shoes,35.06,"Signature Cotton Shirt 081, a shoes product designed for everyday use. Explore practical fashion quality and thoughtful details.",3.5
+P0082,Radiant Body Lotion 082,Beauty,Wellness,24.48,"Radiant Body Lotion 082, a wellness product designed for everyday use. Explore practical beauty quality and thoughtful details.",3.5
+P0083,Trail Trail Pack 083,Sports,Training,20.72,"Trail Trail Pack 083, a training product designed for everyday use. Explore practical sports quality and thoughtful details.",4.3
+P0084,Modern Reference Guide 084,Books,Children,9.09,"Modern Reference Guide 084, a children product designed for everyday use. Explore practical books quality and thoughtful details.",3.7
+P0085,Portable Speaker 085,Electronics,Accessories,10.43,"Portable Speaker 085, a accessories product designed for everyday use. Explore practical electronics quality and thoughtful details.",3.3
+P0086,Modern Storage Basket 086,Home & Kitchen,Decor,23.09,"Modern Storage Basket 086, a decor product designed for everyday use. Explore practical home & kitchen quality and thoughtful details.",3.2
+P0087,Tailored Backpack 087,Fashion,Shoes,15.28,"Tailored Backpack 087, a shoes product designed for everyday use. Explore practical fashion quality and thoughtful details.",4.6
+P0088,Radiant Body Lotion 088,Beauty,Makeup,45.57,"Radiant Body Lotion 088, a makeup product designed for everyday use. Explore practical beauty quality and thoughtful details.",3.4
+P0089,Performance Fitness Gloves 089,Sports,Training,7.27,"Performance Fitness Gloves 089, a training product designed for everyday use. Explore practical sports quality and thoughtful details.",3.3
+P0090,Modern Recipe Book 090,Books,Children,10.97,"Modern Recipe Book 090, a children product designed for everyday use. Explore practical books quality and thoughtful details.",3.9
+P0091,Wireless Headphones 091,Electronics,Audio,21.6,"Wireless Headphones 091, a audio product designed for everyday use. Explore practical electronics quality and thoughtful details.",3.6
+P0092,Classic Organizer 092,Home & Kitchen,Appliances,28.83,"Classic Organizer 092, a appliances product designed for everyday use. Explore practical home & kitchen quality and thoughtful details.",4.9
+P0093,Signature Backpack 093,Fashion,Bags,34.82,"Signature Backpack 093, a bags product designed for everyday use. Explore practical fashion quality and thoughtful details.",4.9
+P0094,Nourishing Body Lotion 094,Beauty,Skincare,18.53,"Nourishing Body Lotion 094, a skincare product designed for everyday use. Explore practical beauty quality and thoughtful details.",4.2
+P0095,Active Yoga Mat 095,Sports,Training,70.77,"Active Yoga Mat 095, a training product designed for everyday use. Explore practical sports quality and thoughtful details.",4.3
+P0096,Essential Learning Journal 096,Books,Technology,63.26,"Essential Learning Journal 096, a technology product designed for everyday use. Explore practical books quality and thoughtful details.",3.5
+P0097,Digital Speaker 097,Electronics,Computer,63.33,"Digital Speaker 097, a computer product designed for everyday use. Explore practical electronics quality and thoughtful details.",4.7
+P0098,Compact Table Lamp 098,Home & Kitchen,Kitchen,30.34,"Compact Table Lamp 098, a kitchen product designed for everyday use. Explore practical home & kitchen quality and thoughtful details.",3.8
+P0099,Signature Jacket 099,Fashion,Accessories,56.77,"Signature Jacket 099, a accessories product designed for everyday use. Explore practical fashion quality and thoughtful details.",3.5
+P0100,Gentle Moisturizer 100,Beauty,Makeup,23.94,"Gentle Moisturizer 100, a makeup product designed for everyday use. Explore practical beauty quality and thoughtful details.",4.9
+P0101,Training Yoga Mat 101,Sports,Cycling,93.77,"Training Yoga Mat 101, a cycling product designed for everyday use. Explore practical sports quality and thoughtful details.",3.9
+P0102,Complete Reference Guide 102,Books,Fiction,19.87,"Complete Reference Guide 102, a fiction product designed for everyday use. Explore practical books quality and thoughtful details.",4.3
+P0103,Pro Headphones 103,Electronics,Mobile,13.67,"Pro Headphones 103, a mobile product designed for everyday use. Explore practical electronics quality and thoughtful details.",5.0
+P0104,Compact Cookware Set 104,Home & Kitchen,Decor,9.24,"Compact Cookware Set 104, a decor product designed for everyday use. Explore practical home & kitchen quality and thoughtful details.",4.4
+P0105,Urban Sneakers 105,Fashion,Accessories,122.81,"Urban Sneakers 105, a accessories product designed for everyday use. Explore practical fashion quality and thoughtful details.",4.6
+P0106,Nourishing Moisturizer 106,Beauty,Skincare,9.41,"Nourishing Moisturizer 106, a skincare product designed for everyday use. Explore practical beauty quality and thoughtful details.",4.7
+P0107,Performance Training Bands 107,Sports,Cycling,58.41,"Performance Training Bands 107, a cycling product designed for everyday use. Explore practical sports quality and thoughtful details.",4.9
+P0108,Practical Story Collection 108,Books,Technology,21.15,"Practical Story Collection 108, a technology product designed for everyday use. Explore practical books quality and thoughtful details.",4.8
+P0109,Portable Phone Stand 109,Electronics,Computer,26.83,"Portable Phone Stand 109, a computer product designed for everyday use. Explore practical electronics quality and thoughtful details.",4.4
+P0110,Modern Cookware Set 110,Home & Kitchen,Kitchen,37.04,"Modern Cookware Set 110, a kitchen product designed for everyday use. Explore practical home & kitchen quality and thoughtful details.",3.5
+P0111,Tailored Cotton Shirt 111,Fashion,Clothing,26.83,"Tailored Cotton Shirt 111, a clothing product designed for everyday use. Explore practical fashion quality and thoughtful details.",3.7
+P0112,Radiant Face Serum 112,Beauty,Haircare,99.85,"Radiant Face Serum 112, a haircare product designed for everyday use. Explore practical beauty quality and thoughtful details.",3.9
+P0113,Training Fitness Gloves 113,Sports,Outdoor,36.52,"Training Fitness Gloves 113, a outdoor product designed for everyday use. Explore practical sports quality and thoughtful details.",3.6
+P0114,Practical Learning Journal 114,Books,Fiction,35.38,"Practical Learning Journal 114, a fiction product designed for everyday use. Explore practical books quality and thoughtful details.",4.7
+P0115,Smart Charger 115,Electronics,Audio,18.46,"Smart Charger 115, a audio product designed for everyday use. Explore practical electronics quality and thoughtful details.",3.2
+P0116,Classic Table Lamp 116,Home & Kitchen,Storage,18.7,"Classic Table Lamp 116, a storage product designed for everyday use. Explore practical home & kitchen quality and thoughtful details.",4.0
+P0117,Everyday Jacket 117,Fashion,Bags,45.64,"Everyday Jacket 117, a bags product designed for everyday use. Explore practical fashion quality and thoughtful details.",3.2
+P0118,Daily Cleansing Balm 118,Beauty,Wellness,33.44,"Daily Cleansing Balm 118, a wellness product designed for everyday use. Explore practical beauty quality and thoughtful details.",3.7
+P0119,Training Running Bottle 119,Sports,Training,21.96,"Training Running Bottle 119, a training product designed for everyday use. Explore practical sports quality and thoughtful details.",5.0
+P0120,Illustrated Field Guide 120,Books,Children,20.03,"Illustrated Field Guide 120, a children product designed for everyday use. Explore practical books quality and thoughtful details.",4.2
